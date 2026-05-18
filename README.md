@@ -2,7 +2,6 @@
 
 A clean, dark-themed personal productivity dashboard for developers — built with React, Vite, and Tailwind CSS. Pull together your GitHub stats, LeetCode progress, a Pomodoro timer, live weather, notes, bookmarks, a study tracker, and a calendar — all in one place.
 
-**Live demo:** *(add your Vercel/GitHub Pages URL here)*
 
 ---
 
